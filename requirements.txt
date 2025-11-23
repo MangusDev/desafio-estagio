@@ -1,0 +1,7 @@
+streamlit
+scholarly
+requests
+biopython
+supabase
+pandas
+python-dotenv
